@@ -7,7 +7,7 @@ export const profile = {
   introduction:
     "I’m an enthusiastic technology student curious about how thoughtful design and code can make everyday things better. I’m exploring web development, software engineering, and UI/UX—learning by building, asking questions, and trying new tools.",
   hobbies: ['Traveling', 'Exploring new places', 'Photography'],
-  portrait: '/images/profile.jpg',
+  portrait: `${import.meta.env.BASE_URL}images/profile.jpg`,
 }
 
 export const navigation = [
